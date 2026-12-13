@@ -1,1 +1,2 @@
 vless://c49d0271-d84b-4ff3-ae49-29870778dd36@172.64.151.167:80?host=thv-1.optnl.com&encryption=none&type=ws&security=none&path=%2Fvless%2Fopentunnel-tast01#TH%F0%9F%87%B9%F0%9F%87%AD
+vless://04897dca-ad5b-433b-8ce1-cfeee367ba54@172.64.151.167:80?host=kov-1.optnl.com&path=%2Fvless%2Fopentunnel-krtast01&encryption=none&security=none&type=ws#KOR%F0%9F%87%B0%F0%9F%87%B7
