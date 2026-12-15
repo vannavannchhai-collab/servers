@@ -1,4 +1,4 @@
-vless://c49d0271-d84b-4ff3-ae49-29870778dd36@172.64.151.167:80?host=thv-1.optnl.com&encryption=none&type=ws&security=none&path=%2Fvless%2Fopentunnel-tast01#TH%F0%9F%87%B9%F0%9F%87%AD
+vless://804bf4e4-703d-49a7-ad8f-9df8378e70b3@metfone.thebestvipkh.stream:80?path=%2Fvless&security=none&encryption=none&host=sg6.adijayapedia.cloud&type=ws#10%20Menit
 vless://04897dca-ad5b-433b-8ce1-cfeee367ba54@172.64.151.167:80?host=kov-1.optnl.com&path=%2Fvless%2Fopentunnel-krtast01&encryption=none&security=none&type=ws#KOR%F0%9F%87%B0%F0%9F%87%B7
 vless://7967bf59-57e3-4cde-9898-527b0fe60022@172.64.151.167:8443?path=%2Fdula%3FTelegram-WangCai2&security=tls&encryption=none&insecure=1&host=speed.dulacloud.store&fp=chrome&type=ws&allowInsecure=1&sni=speed.dulacloud.store#%F0%9F%94%B4Met.fone.free.%20SG%F0%9F%87%B8%F0%9F%87%AC
 vless://7967bf59-57e3-4cde-9898-527b0fe60022@188.114.97.3:8443?path=%2Fdula%3FTelegram-WangCai2&security=tls&encryption=none&insecure=1&host=speed.dulacloud.store&fp=chrome&type=ws&allowInsecure=1&sni=speed.dulacloud.store#%F0%9F%9F%A1Cellcard%20free.Met.vpn%F0%9F%87%B8%F0%9F%87%AC
